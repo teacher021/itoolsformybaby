@@ -1,0 +1,27 @@
+{
+  "name": "itools",
+  "productName": "Itools",
+  "version": "1.0.0",
+  "description": "Visor de PDF interactivo para libros de inglés",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "31.7.7",
+    "electron-builder": "24.13.3"
+  },
+  "build": {
+    "appId": "com.itools.app",
+    "productName": "Itools",
+    "files": ["main.js", "index.html", "package.json"],
+    "win": { "target": "nsis" },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}
